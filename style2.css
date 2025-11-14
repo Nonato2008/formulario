@@ -1,0 +1,26 @@
+body {
+    background: linear-gradient(135deg, #5e045e 0%, #8a1fab 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    padding: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1.4;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1:hover {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+    transition: text-shadow 0.3s ease;
+}   
